@@ -2,7 +2,7 @@
 
 이 저장소는 **서명과 검증을 마친 정식 Windows 설치 파일만** 게시하는 공개 배포 저장소입니다.
 
-- 교사용 공식 다운로드 주소: <https://eduitit.site/downloads/eduitit-pdf/>
+- 교사용 공식 다운로드 주소: <https://eduitit.com/downloads/eduitit-pdf/>
 - 비공개 파일럿 빌드는 이 저장소에 게시하지 않습니다.
 - 소스 코드는 별도의 비공개 저장소에서 관리합니다.
 
